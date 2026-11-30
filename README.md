@@ -80,9 +80,9 @@ An intelligent conversational voice assistant executive built for enterprise cus
 A desktop forensics workstation for raw bit-stream disk imaging (.dd/.raw), cryptographic hash verification (MD5 & SHA-256), deleted file carving, and court-ready PDF case reports.
 - **Tech:** Python, CustomTkinter, WMI, Hashlib, SQLite, ReportLab
 
-### 🐠 [KTS Aquarium — 3D E-Commerce Platform](https://github.com/pradeep5250/kts-aquarium-3d-ecommerce)
-A high-performance 3D interactive e-commerce platform built with Three.js WebGL graphics, GSAP animations, Python FastAPI backend, and MongoDB.
-- **Tech:** Three.js, GSAP, FastAPI, MongoDB, Nginx
+### ⚡ [PSPM 2.0 — Intelligent Laptop Power & Performance Manager](https://github.com/pradeep5250/PSPM-2.0-Dell-G15-Power-Manager)
+An automatic Windows 11 power and performance management system for the Dell G15 5530 (Intel Core i7 HX + RTX 3050) that dynamically switches refresh rate (60Hz/120Hz), Windows Power Overlays, Hybrid GPU preferences, and EcoQoS background throttling on AC/battery events without restarting.
+- **Tech:** Python 3.12, Win32 API (`ctypes` / `pywin32`), PDH GPU Telemetry, `powrprof.dll`, Tkinter
 
 ### 🏨 [Hotel Management System (Java Swing + MySQL)](https://github.com/pradeep5250/hotel-management-system-java)
 A desktop enterprise hotel software application managing room availability, guest check-in/check-out, billing calculations, and SQL persistence via the DAO architecture.
