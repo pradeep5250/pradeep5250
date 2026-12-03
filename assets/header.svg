@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0B1930"/>
+      <stop offset="100%" stop-color="#072844"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#0077FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0052A3" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0052A3" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#9BE7FF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00E5FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#cyberGrid)"/>
+
+  <!-- Ambient glowing orbs -->
+  <circle cx="180" cy="70" r="90" fill="#00E5FF" opacity="0.06">
+    <animate attributeName="r" values="80;105;80" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="180" r="110" fill="#0066FF" opacity="0.08">
+    <animate attributeName="r" values="110;85;110" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Cyber Waves -->
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="
+        M0,195 C250,155 450,235 720,190 C960,150 1080,220 1200,185 L1200,260 L0,260 Z;
+        M0,185 C280,225 480,155 750,200 C980,235 1100,165 1200,195 L1200,260 L0,260 Z;
+        M0,195 C250,155 450,235 720,190 C960,150 1080,220 1200,185 L1200,260 L0,260 Z
+      "/>
+  </path>
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+        M0,210 C300,240 540,175 820,215 C1020,240 1120,195 1200,210 L1200,260 L0,260 Z;
+        M0,220 C260,185 520,245 800,200 C1000,175 1120,230 1200,215 L1200,260 L0,260 Z;
+        M0,210 C300,240 540,175 820,215 C1020,240 1120,195 1200,210 L1200,260 L0,260 Z
+      "/>
+  </path>
+
+  <!-- Animated Top Accent Line -->
+  <line x1="80" y1="34" x2="1120" y2="34" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <rect x="80" y="32" width="120" height="4" rx="2" fill="#00E5FF" filter="url(#glow)">
+    <animate attributeName="x" values="80;1000;80" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Main Title & Subtitle -->
+  <text x="600" y="118" text-anchor="middle" font-family="'Segoe UI', 'Fira Code', sans-serif" font-size="56" font-weight="800" fill="url(#textGrad)" letter-spacing="3" filter="url(#glow)">
+    PRADEEP S
+  </text>
+  <text x="600" y="160" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="19" font-weight="600" fill="#A5F3FC" letter-spacing="1.5">
+    CYBER SECURITY ENGINEER  •  ETHICAL HACKER  •  FULL STACK &amp; AI SYSTEMS
+  </text>
+
+  <!-- Corner Brackets -->
+  <path d="M26,56 L26,26 L56,26" fill="none" stroke="#00E5FF" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M1144,26 L1174,26 L1174,56" fill="none" stroke="#00E5FF" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M26,204 L26,234 L56,234" fill="none" stroke="#00E5FF" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M1144,234 L1174,234 L1174,204" fill="none" stroke="#00E5FF" stroke-width="2.5" stroke-opacity="0.7"/>
+</svg>

@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Cyber Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:091428,45:0052A3,100:00E5FF&height=220&section=header&text=Pradeep%20S&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cyber%20Security%20Engineer%20%E2%80%A2%20Ethical%20Hacker%20%E2%80%A2%20Full%20Stack%20%26%20AI%20Systems&descAlignY=60&descSize=16" width="100%" alt="Pradeep S Header Banner" />
+<img src="./assets/header.svg" width="100%" alt="Pradeep S Header Banner" />
 
 <!-- Animated Terminal Typing SVG -->
 <a href="https://github.com/pradeep5250">
@@ -165,7 +165,7 @@ I'm a Computer Science and Engineering student specializing in **Cyber Security*
 <br/><br/>
 
 <a href="https://github.com/pradeep5250">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pradeep5250&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&radius=10" width="96%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pradeep5250&theme=tokyonight" width="92%" alt="GitHub Profile Summary" />
 </a>
 
 </div>
@@ -193,6 +193,6 @@ in_progress:
 ### ⭐ *"Learn deeply. Build practically. Secure everything."* ⭐
 
 <!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:0052A3,100:091428&height=120&section=footer" width="100%" alt="Pradeep S Footer Wave" />
+<img src="./assets/footer.svg" width="100%" alt="Pradeep S Footer Wave" />
 
 </div>
